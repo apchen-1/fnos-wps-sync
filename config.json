@@ -1,0 +1,9 @@
+{
+  "sync_dir": "/vol1/1000/wps-sync",
+  "state_file": "/app/wps-sync/sync_state.json",
+  "cookies_file": "/app/wps-sync/cookies.json",
+  "wps_drive_url": "https://drive.wps.cn/",
+  "sync_interval_minutes": 60,
+  "headless": true,
+  "download_timeout": 300
+}
